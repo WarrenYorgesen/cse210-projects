@@ -11,10 +11,12 @@ public class Review
     protected List<string> _questionStrings = new List<string>();
     private List<QuestionAnswerData> _questionList = new List<QuestionAnswerData>();
 
+
     public Review()
     {
         _reviewType = "media";
     }
+
     
     public virtual void FillQuestionList()
     {
@@ -27,6 +29,8 @@ public class Review
         //     _questionList.Add(QAD);
         // }
     }
+
+    
     public void StartReview()
     {
         Console.Clear();
@@ -41,6 +45,7 @@ public class Review
         FinalReviewQuestions();
     }
 
+
     public void AskQuestions()
     {
         foreach (QuestionAnswerData data in _questionList)
@@ -50,6 +55,7 @@ public class Review
             data.SetAnswer(Console.ReadLine());
         }
     }
+
     
     public void FinalReviewQuestions()
     {
@@ -79,10 +85,12 @@ public class Review
         _rating = Console.ReadLine();
     }
 
+
     public void AddToQAList(QuestionAnswerData QAD)
     {
         _questionList.Add(QAD);
     }
+
     public List<QuestionAnswerData> GetQAList()
     {
         return _questionList;
@@ -114,38 +122,48 @@ public class Review
     {
         return _reviewType;
     }
+
     public string GetMediaName()
     {
         return _mediaName;
     }
+
     public string GetDescription()
     {
         return _description;
     }
+
     public string GetRecommendation()
     {
         return _recommendation;
     }
+
     public string GetRating()
     {
         return _rating;
     }
 
 
+
+
     public void SetMediaName(string mediaName)
     {
         _mediaName = mediaName;
     }
+
     public void SetDescription(string description)
     {
         _description = description;
     }
+
     public void SetRecommendation(string recommendation)
     {
         _recommendation = recommendation;
     }
+
     public void SetRating(string rating)
     {
         _rating = rating;
     }
+
 }

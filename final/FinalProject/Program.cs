@@ -7,11 +7,14 @@ class Program
 {
     static void Main(string[] args)
     {
+
         string stringChoice = "";
         int choice = 0;
         bool runProgram = true;
+
         Review newReview = null;
         FileManage fileManage = new FileManage();
+
         while (runProgram == true)
         {
             choice = 0;
@@ -82,12 +85,18 @@ class Program
                     Console.ReadLine();
                     continue;
                 }
+
+
                 Console.WriteLine();
                 Console.WriteLine("Press enter to continue: ");
                 Console.ReadLine();
                 Console.Clear();
                 Console.WriteLine("Do you want to save your review to a file? (yes) or (no) ");
+
+
                 bool loop = true;
+
+
                 while (loop == true)
                 {
                     stringChoice = Console.ReadLine();
@@ -111,16 +120,20 @@ class Program
                     }
                 }
 
+
                 continue;
             }
 
 
+
             if (choice == 2)
             {
+
                 Console.Clear();
                 Console.WriteLine("What file do you want to load from?");
                 string file = Console.ReadLine();
                 List<List<string>> nestedList = fileManage.load(file);
+
 
                 if (nestedList == null)
                 {
@@ -129,9 +142,11 @@ class Program
                     continue;
                 }
                 
+
                 List<string> line1 = nestedList[0];
                 string mediaType = line1[0];
                 
+
                 if (mediaType == "Movie")
                 {
                     newReview = new MovieReview(false);
@@ -181,13 +196,16 @@ class Program
                     newReview.AddToQAList(QAD);
                 }
 
+
                 newReview.DisplayFinishedReview();
+
 
                 Console.WriteLine();
                 Console.WriteLine("Press enter to continue: ");
                 Console.ReadLine();
                 continue;
             }
+
 
 
             if (choice == 3)

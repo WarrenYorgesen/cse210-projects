@@ -14,8 +14,8 @@ public class FileManage
 
             File.AppendAllText(file, questionAndAnswer); 
         }
-
     }
+
     public List<List<string>> load(string file)
     {
         if (File.Exists(file))
