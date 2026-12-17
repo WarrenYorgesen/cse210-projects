@@ -75,7 +75,7 @@ public class Review
             Console.WriteLine("Whoops, what you typed in was not a (yes) or a (no)!");
         }
         Console.Clear();
-        Console.WriteLine("What would you rate this out of 10?");
+        Console.WriteLine("What would you rate it out of 10?");
         _rating = Console.ReadLine();
     }
 
