@@ -9,7 +9,7 @@ public class Review
     private string _recommendation = "";
     private string _rating = "";
     protected List<string> _questionStrings = new List<string>();
-    protected List<QuestionAnswerData> _questionList = new List<QuestionAnswerData>();
+    private List<QuestionAnswerData> _questionList = new List<QuestionAnswerData>();
 
     public Review()
     {
